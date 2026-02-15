@@ -1,0 +1,42 @@
+{
+  "output_dir": "experiments/validation_simulation/iter_2/outputs",
+  "figure_dir": "paper/figures/iter_2",
+  "table_dir": "paper/tables/iter_2",
+  "data_dir": "paper/data/iter_2",
+  "seeds": [11, 23, 37, 51],
+  "sweeps": {
+    "EXP_H1_joint_durability": {
+      "baseline_hazard": ["cox_ph", "weibull", "piecewise_exponential"],
+      "c_peptide_threshold_pmol": ["50", "100", "200"],
+      "endpoint_window_days": ["90-365", "90-548", "180-365"],
+      "weight_trimming": ["none", "0.01", "0.05"]
+    },
+    "EXP_H2_endpoint_harmonization": {
+      "cdf_smoothing": ["none", "kernel", "spline"],
+      "endpoint_set": ["HbA1c+SHE", "HbA1c+SHE+II"],
+      "hba1c_threshold": ["6.5", "7.0"],
+      "tir_range_target": ["70-180", "54-180"]
+    },
+    "EXP_H3_beta_cell_function_composite": {
+      "c_peptide_threshold_pmol": ["50", "100", "200"],
+      "outcome_window_days": ["180-365", "90-365", "180-548"],
+      "standardization": ["zscore", "rank", "none"],
+      "weight_scheme": ["equal", "prior_weighted", "data_driven"]
+    },
+    "EXP_H4_safety_utility_subgroup": {
+      "benefit_weights": ["equal", "glycemic_emphasis", "safety_emphasis"],
+      "followup_months": ["12", "24", "36"],
+      "lambda": ["0.0", "0.5", "1.0", "2.0"],
+      "sae_definition": ["all_SAE", "immunosuppression_related"]
+    },
+    "EXP_H5_potency_durability": {
+      "durability_definition": ["C_peptide_peak_100", "C_peptide_0_3_ngml", "II_180_365"],
+      "lot_random_effect": ["none", "intercept_only"],
+      "potency_weights": ["equal", "prior_weighted", "ridge"],
+      "timepoint_months": ["12", "24"]
+    }
+  },
+  "run_sweeps": {
+    "strategy": "first_value"
+  }
+}

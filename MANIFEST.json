@@ -1,0 +1,28 @@
+{
+  "code": [],
+  "created_at": "2026-02-15T23:23:56.109572+00:00",
+  "paper": {
+    "bibtex": "paper/references.bib",
+    "latex": "paper/main.tex",
+    "pdf": "paper/main.pdf"
+  },
+  "phases": [
+    "hypothesis_methodology",
+    "knowledge_acquisition",
+    "knowledge_distillation",
+    "review_feedback",
+    "user_input",
+    "user_presentation",
+    "validation_simulation",
+    "writing_presentation"
+  ],
+  "session_id": "c1d94374-e760-4281-9629-52aef0306a32",
+  "sources": "sources/sources.json",
+  "workspace": {
+    "experiments": "experiments",
+    "knowledge": "knowledge",
+    "paper_data": "paper/data",
+    "paper_figures": "paper/figures",
+    "paper_tables": "paper/tables"
+  }
+}

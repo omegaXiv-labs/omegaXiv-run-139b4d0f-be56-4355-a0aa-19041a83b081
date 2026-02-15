@@ -1,0 +1,82 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Barton et~al.(2012)Barton, Rickels, Alejandro, et~al.]{Barton2012CITR}
+Franca~B. Barton, Michael~R. Rickels, Rodolfo Alejandro, et~al.
+\newblock Improvement in outcomes of clinical islet transplantation: 1999-2010.
+\newblock \emph{Diabetes Care}, 2012.
+\newblock \doi{10.2337/dc12-0063}.
+\newblock URL \url{https://doi.org/10.2337/dc12-0063}.
+
+\bibitem[Battelino et~al.(2019)]{Battelino2019TIR}
+Tadej Battelino et~al.
+\newblock Clinical targets for continuous glucose monitoring data
+  interpretation: Recommendations from the international consensus on time in
+  range.
+\newblock \emph{Diabetes Care}, 2019.
+\newblock \doi{10.2337/dci19-0028}.
+\newblock URL \url{https://doi.org/10.2337/dci19-0028}.
+
+\bibitem[Hering et~al.(2016)Hering, Clarke, Bridges, et~al.]{Hering2016CIT07}
+Bernhard~J. Hering, William~R. Clarke, Nancy~D. Bridges, et~al.
+\newblock Phase 3 trial of transplantation of human islets in type 1 diabetes
+  complicated by severe hypoglycemia.
+\newblock \emph{Diabetes Care}, 2016.
+\newblock \doi{10.2337/dc15-1988}.
+\newblock URL \url{https://doi.org/10.2337/dc15-1988}.
+
+\bibitem[Markmann et~al.(2021)Markmann, Rickels, Eggerman,
+  et~al.]{Markmann2021CIT06}
+James~F. Markmann, Michael~R. Rickels, Thomas~L. Eggerman, et~al.
+\newblock Phase 3 trial of human islet-after-kidney transplantation in type 1
+  diabetes.
+\newblock \emph{American Journal of Transplantation}, 2021.
+\newblock \doi{10.1111/ajt.16174}.
+\newblock URL \url{https://doi.org/10.1111/ajt.16174}.
+
+\bibitem[Reichman et~al.(2025)Reichman, Markmann, Odorico,
+  et~al.]{Reichman2025NEJM}
+T.~W. Reichman, J.~F. Markmann, J.~Odorico, et~al.
+\newblock Stem cell-derived, fully differentiated islets for type 1 diabetes.
+\newblock \emph{New England Journal of Medicine}, 2025.
+\newblock \doi{10.1056/NEJMoa2506549}.
+\newblock URL \url{https://doi.org/10.1056/NEJMoa2506549}.
+
+\bibitem[Ricordi et~al.(2016)]{Ricordi2016Manufacturing}
+Camillo Ricordi et~al.
+\newblock National institutes of health-sponsored clinical islet
+  transplantation consortium phase 3 trial: Manufacture of a complex cellular
+  product at eight processing facilities.
+\newblock \emph{Diabetes}, 2016.
+\newblock \doi{10.2337/db16-0234}.
+\newblock URL \url{https://doi.org/10.2337/db16-0234}.
+
+\bibitem[Seaquist et~al.(2013)Seaquist, Anderson, Childs,
+  et~al.]{Seaquist2013Hypoglycemia}
+Elizabeth~R. Seaquist, John Anderson, Belinda Childs, et~al.
+\newblock Hypoglycemia and diabetes: A report of a workgroup of the american
+  diabetes association and the endocrine society.
+\newblock \emph{Diabetes Care}, 2013.
+\newblock \doi{10.2337/dc12-2480}.
+\newblock URL \url{https://doi.org/10.2337/dc12-2480}.
+
+\bibitem[Shankar et~al.(2016)Shankar, Vella, Raymond, et~al.]{Shankar2016MMTT}
+Sudha~S. Shankar, Adrian Vella, Ralph~H. Raymond, et~al.
+\newblock Standardized mixed-meal tolerance and arginine stimulation tests
+  provide reproducible and complementary measures of beta-cell function.
+\newblock \emph{Diabetes Care}, 2016.
+\newblock \doi{10.2337/dc15-0931}.
+\newblock URL \url{https://doi.org/10.2337/dc15-0931}.
+
+\bibitem[{U.S. Food and Drug Administration}(2009)]{FDA2009Guidance}
+{U.S. Food and Drug Administration}.
+\newblock Guidance for industry: Considerations for allogeneic pancreatic islet
+  cell products, 2009.
+\newblock URL \url{https://www.fda.gov/media/77497/download}.
+\newblock Accessed 2026-02-15.
+
+\end{thebibliography}
