@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    {
+      "kind": "3d",
+      "label": "Stem Cell-Derived Pancreatic Islet Model",
+      "uri": "workspace/experiments/previews/pancreatic-islet-model.glb"
+    }
+  ],
+  "publicationPreview": {
+    "kind": "3d",
+    "label": "Stem Cell-Derived Pancreatic Islet Model",
+    "caption": "Curated sample of a pancreatic islet with a beta-cell enriched core, peripheral alpha and delta cells, and penetrating capillary branches.",
+    "phase": "validation_simulation",
+    "asset": {
+      "path": "workspace/experiments/previews/pancreatic-islet-model.glb",
+      "mimeType": "model/gltf-binary"
+    },
+    "poster": {
+      "path": "workspace/paper/figures/pancreatic-islet-poster.png",
+      "mimeType": "image/png"
+    }
+  }
+}

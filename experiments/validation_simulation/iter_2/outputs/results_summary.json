@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "blocked_reason": "seaborn_not_installed",
+  "notes": "Iter_2 experiments were not executed because seaborn could not be installed without a reachable package index. SymPy validation was run separately.",
+  "expected_outputs": {
+    "figures_dir": "paper/figures/iter_2",
+    "tables_dir": "paper/tables/iter_2",
+    "data_dir": "paper/data/iter_2"
+  },
+  "sympy_report": "experiments/validation_simulation/iter_2/outputs/sympy_validation_report.md"
+}
